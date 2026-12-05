@@ -1,1 +1,1 @@
-BU verifciton html dosyasyı nsaıl kulancaksanız kulanan bb
+Bu doğrulama simgesi kulanan kulansın bb
